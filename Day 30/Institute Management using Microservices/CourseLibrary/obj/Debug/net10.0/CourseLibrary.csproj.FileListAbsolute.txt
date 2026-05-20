@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\bin\Debug\net10.0\CourseLibrary.deps.json
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\bin\Debug\net10.0\CourseLibrary.runtimeconfig.json
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\bin\Debug\net10.0\CourseLibrary.dll
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\bin\Debug\net10.0\CourseLibrary.pdb
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.csproj.AssemblyReference.cache
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.dll
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\refint\CourseLibrary.dll
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.pdb
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\CourseLibrary.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 30\Institute Management using Microservices\CourseLibrary\obj\Debug\net10.0\ref\CourseLibrary.dll

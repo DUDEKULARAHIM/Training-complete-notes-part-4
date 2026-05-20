@@ -1,0 +1,11 @@
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\bin\Release\net10.0\MyPackage_SNRao.deps.json
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\bin\Release\net10.0\MyPackage_SNRao.dll
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\bin\Release\net10.0\MyPackage_SNRao.pdb
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.dll
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\refint\MyPackage_SNRao.dll
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\MyPackage_SNRao.pdb
+C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\obj\Release\net10.0\ref\MyPackage_SNRao.dll

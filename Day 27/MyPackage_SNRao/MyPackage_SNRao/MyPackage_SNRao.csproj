@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<Authors>S.N.Rao</Authors>
+	<PackageId>MyPackage_SNRao</PackageId>
+	<Version>1.0.0</Version>
+	<Company>CTS</Company>
+	<Description>This is a simple arithmetic package</Description>
+  </PropertyGroup>
+
+</Project>

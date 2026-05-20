@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>JS Functions</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css" />
+    <script>
+        function sayHi() {
+            alert("Hi");
+        }
+        var sayHello = function() {
+            alert("Hello");
+        }
+        var welcome = () => alert("Welcome");
+    </script>
+</head>
+<body>
+    <div class="row">
+        <div class="col-lg-2">
+            <input class="btn btn-primary" type="button" value="Hi" onclick="sayHi()" />
+        </div>
+        <div class="col-lg-2">
+            <input class="btn btn-secondary" type="button" value="Hello" onclick="sayHello()" />
+        </div>
+        <div class="col-lg-8">
+            <input class="btn btn-dark" type="button" value="Welcome" onclick="welcome()" />
+        </div>
+    </div> 
+</body>
+</html>

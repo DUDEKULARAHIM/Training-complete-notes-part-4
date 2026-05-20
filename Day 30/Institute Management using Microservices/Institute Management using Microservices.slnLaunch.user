@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "CourseWebApi\\CourseWebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BatchWebApi\\BatchWebApi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "StudentWebApi\\StudentWebApi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

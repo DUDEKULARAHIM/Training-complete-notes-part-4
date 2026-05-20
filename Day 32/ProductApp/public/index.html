@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>Product App</title>
+  <script src="js/jquery-v4.0.0.js"></script>
+  <script>
+    function showProducts() {
+        $("#products").empty();
+	    $.getJSON("/api/product", function(products) {
+	     $.each(products, function(key, val) {
+            var str = val.id + "-" + val.name + "-" + val.category + "-Rs." + val.price;
+            $('<LI/>', { text: str }).appendTo($("#products"));
+         });
+        });
+    }
+    function saveProduct() {
+       var pid = $("#txtId").val();
+       var pname = $("#txtName").val();
+       var cat = $("#lstCategory").val();
+       var price = $("#txtPrice").val();
+       var product = { "id": pid, "name": pname, "category": cat, "price": price };
+           $.ajax({
+                    type: 'POST',
+                    url: '/api/product',
+                    contentType: 'application/json; charset=utf-8',
+                    data: JSON.stringify(product),
+                    success: function () {
+                        alert('Product added');
+		                showProducts();
+                    },
+                    error: function (err) {
+                        console.log(err);
+                        alert(err.statusText);
+                    }
+           });
+    }
+    function getProductById() {
+        var pid = $("#txtId").val();
+	    $.getJSON("/api/product/byid/" + pid)
+          .done(function(product, textStatus, jqXHR) {
+           $("#txtId").val(product.id);
+           $("#txtName").val(product.name);
+           $("#lstCategory").val(product.category);
+           $("#txtPrice").val(product.price);
+          })
+          .fail(function(jqXHR, textStatus, errorThrown) {
+            alert(jqXHR.responseJSON.errorMsg);
+          });
+    }
+    function getProductsByCat() {
+        var cat = $("#lstCategory").val();
+        $("#productsByCat").empty();
+	    $.getJSON("/api/product/bycat/" + cat, function(products) {
+	     $.each(products, function(key, val) {
+            var str = val.id + "-" + val.name + "-" + val.category + "-Rs." + val.price;
+            $('<LI/>', { text: str }).appendTo($("#productsByCat"));
+         });
+        });
+    }
+    function updateProduct() {
+       var pid = $("#txtId").val();
+       var pname = $("#txtName").val();
+       var cat = $("#lstCategory").val();
+       var price = $("#txtPrice").val();
+       var product = { "id": pid, "name": pname, "category": cat, "price": price };
+           $.ajax({
+                    type: 'PUT',
+                    url: '/api/product/' + pid,
+                    contentType: 'application/json; charset=utf-8',
+                    data: JSON.stringify(product),
+                    success: function () {
+                        alert('Product details updated');
+		                showProducts();
+                    },
+                    error: function (err) {
+                        console.log(err);
+                        alert(err.statusText);
+                    }
+           });
+    }
+    function deleteProduct() {
+        var pid = $("#txtId").val();
+        $.ajax({
+                    type: 'DELETE',
+                    url: '/api/product/' + pid,
+                    success: function () {
+                        alert('Product deleted');
+		                showProducts();
+                    },
+                    error: function (err) {
+                        console.log(err);
+                        alert(err.statusText);
+                    }
+         });
+    }
+  </script>
+ </head>
+ <body onload="showProducts()">
+  <h3>Product Form</h3>
+  <form id="prodForm">
+    <label for="txtId">Product Id: </label> <input type="text" id="txtId" />
+    <input type="button" value="Search" onclick="getProductById()" />  <br />
+    <label for="txtName">Name: </label> <input type="text" id="txtName" /> <br />
+    <label for="lstCategory">Category: </label>
+    <select id="lstCategory">
+      <option value="Software">Software</option>
+      <option value="Hardware">Hardware</option>
+    </select>
+    <input type="button" value="Search" onclick="getProductsByCat()" />  <br />
+    <label for="txtPrice">Price: </label> <input type="text" id="txtPrice" /> <br/>
+    <input type="button" value="Save" onclick="saveProduct()" />
+    <input type="button" value="Update" onclick="updateProduct()" />
+    <input type="button" value="Delete" onclick="deleteProduct()" />
+  </form>
+  <h3>List of Products</h3>
+  <ul id="products"></ul>
+  <h3>List of Products by Category</h3>
+  <ul id="productsByCat"></ul>
+ </body>
+</html>
+

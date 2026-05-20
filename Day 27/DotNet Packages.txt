@@ -1,0 +1,94 @@
+DotNet Packages
+---------------
+* Package = Compiled Library + Metadata
+* Metadata includes:
+- Package Id
+- Version: Semantic versioning
+  - x.y.z-suffix
+  - x is the major version, y is the minor version, z is the patch
+- Authors
+- Company
+- License
+- README file
+- Description
+- Icon
+- Release notes
+Etc.
+* All public DotNet packages are available in nuget.org
+* NuGet is the package manager for DotNet
+
+* To see the list of packages used in a project:
+> cd '/Users/snrao71/EY-DFS-Nov25/Day 06/Employee Management/EmployeeApp'
+> dotnet list package
+* To install the latest version of a package in the project:
+> dotnet add package Newtonsoft.json
+* To install a specific version of a package in the project:
+> dotnet add package Newtonsoft.json --version 12.0.1
+
+* To install a package in VS Code:
+1) Open Command Palette
+2) Type:
+> NuGet: Add NuGet Package
+3) Select the project where the package should be installed
+4) Type the package name
+5) Select the package
+6) Select a version
+
+* To uninstall a package:
+> dotnet remove package Newtonsoft.json
+* To uninstall a package in VS Code:
+1) Open Command Palette
+2) Type:
+> NuGet: Remove NuGet Package
+3) Select the project
+4) Select the package
+
+Creating a Package
+------------------
+1) Create a class library project
+2) Code the classes
+3) Open the project file (xxx.csproj)
+4) Type the metadata in the <PropertyGroup> section
+5) Create the package:
+> cd '/Users/snrao71/EY-DFS-Nov25/Day 07/Arithmetic/ArithmeticLibrary'
+> dotnet pack
+NOTE: A .nupkg file is created in bin/Release folder
+
+Uploading the Package to nuget.org
+----------------------------------
+1) Open nuget.org
+2) Sign in with your Microsoft account 
+3) Click on 'Upload' link
+4) Click on Browse button and select the .nupkg file
+5) Review the details of your package
+6) Click on Submit button
+
+Unlisting the Package
+---------------------
+1) Open nuget.org and sign in
+2) Click on your username on the top right
+3) Select 'Manage packages'
+4) Select the 'Manage package' icon for the package you want to unlist
+5) Expand the 'Listing' section
+6) Select the version you want to unlist
+7) Uncheck the "List in search results" checkbox
+8) Click on Save button
+NOTE: nuget.org does not support permanent deletion of packages
+
+NuGet API Keys
+--------------
+* NuGet API keys are primarily used to authenticate when publishing packages
+1) Open nuget.org and sign in
+2) Click on your username
+3) Select 'API Keys'
+4) Expand 'Create' section
+5) Type a key name
+6) Select an expiry time
+7) Select a package owner
+8) Select a scope
+9) Type '*' for glob pattern to select all packages, or select the packages
+10) Click on Create button
+11) Copy the key by clicking on the copy button and paste it in a safe place
+12) Publish a new package or a new version of an existing package:
+> cd '/Users/snrao71/EY-DFS-Nov25/Day 07/Arithmetic/ArithmeticLibrary/bin/Release'
+\

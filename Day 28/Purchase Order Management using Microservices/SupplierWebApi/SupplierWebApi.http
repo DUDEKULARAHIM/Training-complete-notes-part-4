@@ -1,0 +1,6 @@
+@SupplierWebApi_HostAddress = http://localhost:5228
+
+GET {{SupplierWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

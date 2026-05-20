@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A58305A5-C4BA-D718-83B7-971AEFDEED6F}|EmployeeMvcApp\\EmployeeMvcApp.csproj|c:\\intde26dfsa001\\day 27\\employeewebapi\\employeemvcapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A58305A5-C4BA-D718-83B7-971AEFDEED6F}|EmployeeMvcApp\\EmployeeMvcApp.csproj|solutionrelative:employeemvcapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A58305A5-C4BA-D718-83B7-971AEFDEED6F}|EmployeeMvcApp\\EmployeeMvcApp.csproj|c:\\intde26dfsa001\\day 27\\employeewebapi\\employeemvcapp\\employeemvcapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A58305A5-C4BA-D718-83B7-971AEFDEED6F}|EmployeeMvcApp\\EmployeeMvcApp.csproj|solutionrelative:employeemvcapp\\employeemvcapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{43168B7E-74A8-4A69-B068-A54BA3612D6D}|EmployeeApiTestProject\\EmployeeApiTestProject.csproj|c:\\intde26dfsa001\\day 27\\employeewebapi\\employeeapitestproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{43168B7E-74A8-4A69-B068-A54BA3612D6D}|EmployeeApiTestProject\\EmployeeApiTestProject.csproj|solutionrelative:employeeapitestproject\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C19B173F-AB32-4B0A-4BB6-477A575CF97F}|EmployeeWebApi\\EmployeeWebApi.csproj|c:\\intde26dfsa001\\day 27\\employeewebapi\\employeewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C19B173F-AB32-4B0A-4BB6-477A575CF97F}|EmployeeWebApi\\EmployeeWebApi.csproj|solutionrelative:employeewebapi\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeMvcApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeeMvcApp\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeMvcApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeeMvcApp\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-17T06:38:03.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeMvcApp",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeMvcApp\\EmployeeMvcApp.csproj",
+              "RelativeDocumentMoniker": "EmployeeMvcApp\\EmployeeMvcApp.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeMvcApp\\EmployeeMvcApp.csproj",
+              "RelativeToolTip": "EmployeeMvcApp\\EmployeeMvcApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-17T04:59:32.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeApiTestProject\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "EmployeeApiTestProject\\UnitTest1.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeApiTestProject\\UnitTest1.cs",
+              "RelativeToolTip": "EmployeeApiTestProject\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:30:48.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeWebApi\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 27\\EmployeeWebApi\\EmployeeWebApi\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeWebApi\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-17T04:29:42.447Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

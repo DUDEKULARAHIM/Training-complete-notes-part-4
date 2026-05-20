@@ -1,0 +1,23 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>JS Closure</title>
+    <script>
+        function wish(firstName, lastName) {
+            var separator = ",";
+            function fullName() {
+                return firstName + separator + lastName;
+            }
+            return fullName();
+        }
+        function printFullName() {
+            var fName = wish("Ramesh", "Kumar");
+            alert(fName);
+        }
+    </script>
+</head>
+<body onload="printFullName()">
+
+</body>
+</html>

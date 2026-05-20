@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ItemLibrary/ItemLibrary.csproj" />
+  <Project Path="ItemWebApi/ItemWebApi.csproj" />
+  <Project Path="POLibrary/POLibrary.csproj" />
+  <Project Path="POWebApi/POWebApi.csproj" />
+  <Project Path="SupplierLibrary/SupplierLibrary.csproj" />
+  <Project Path="SupplierWebApi/SupplierWebApi.csproj" />
+</Solution>

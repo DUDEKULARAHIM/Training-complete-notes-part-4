@@ -1,0 +1,24 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Timer</title>
+    <script>
+            function sayHi(name) {
+                alert("Hello, " + name);
+            }
+            var id;
+            function jsTimer() {
+                alert("Please wait for 3 seconds...");
+                id = setInterval(sayHi, 3000, "Ramesh");
+            }
+            function stopTimer() {
+                clearInterval(id);
+            }
+    </script>
+</head>
+<body onload="jsTimer()">
+    <form>
+        <input type="button" value="Stop" onclick="stopTimer()" />
+    </form>
+</body>
+</html>

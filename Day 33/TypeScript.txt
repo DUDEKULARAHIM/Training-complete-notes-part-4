@@ -1,0 +1,15 @@
+TypeScript
+==========
+* TypeScript = JavaScript + Data Types + OOP
+* Developed by Microsoft
+* v1.0 was released in 2014
+* v6.0.2 was released in Mar, 2026
+* To install TS:
+> npm install --global typescript
+* To check if it is insalled:
+> npm --global list
+* To compile a TS file into JS file:
+> tsc xxx.ts
+> node xxx.js
+
+

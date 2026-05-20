@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="BatchLibrary/BatchLibrary.csproj" />
+  <Project Path="BatchWebApi/BatchWebApi.csproj" />
+  <Project Path="CourseLibrary/CourseLibrary.csproj" />
+  <Project Path="CourseWebApi/CourseWebApi.csproj" />
+  <Project Path="StudentLibrary/StudentLibrary.csproj" />
+  <Project Path="StudentWebApi/StudentWebApi.csproj" />
+</Solution>

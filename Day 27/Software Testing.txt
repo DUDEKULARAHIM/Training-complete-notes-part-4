@@ -1,0 +1,25 @@
+Software Testing
+----------------
+1) Integration testing
+2) User acceptance testing
+3) Functional testing
+4) Performance testing
+5) Load testing
+6) Unit testing: Developers
+
+Unit Testing
+------------
+1) MS Test
+2) NUnit
+3) XUnit: DotNet Core
+
+Test Project
+|- Test Classes
+   |- Test Methods (Test Cases)
+      |- Arrange
+      |- Act
+      |- Assert: True(Pass)/False(Fail)
+
+Mock Tests
+----------
+* Install Moq package

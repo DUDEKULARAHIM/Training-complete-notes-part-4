@@ -1,0 +1,27 @@
+@EmployeeWebApi_HostAddress = http://localhost:5144
+
+GET {{EmployeeWebApi_HostAddress}}/api/Employee/
+Accept: application/json
+###
+
+GET {{EmployeeWebApi_HostAddress}}/api/Employee/101
+###
+
+POST {{EmployeeWebApi_HostAddress}}/api/Employee
+Content-Type: application/json
+{
+    "EmpId": 201,
+    "EmpName": "Rajesh",
+    "Salary": 42000
+}
+###
+
+PUT {{EmployeeWebApi_HostAddress}}/api/Employee/201
+Content-Type: application/json
+{
+    "EmpId": 201,
+    "EmpName": "Rajesh Kumar",
+    "Salary": 42000
+}
+###
+

@@ -1,0 +1,48 @@
+Institute
+=========
+1) Course
+2) Batch
+3) Student
+
+Microservices
+-------------
+* A microservice is a web api project with 1 or few api controllers.
++ Each service can be deployed independently
++ Each service can be scaled up or down independently
++ Even if one service is down, the other services continue to work
++ Each service can be developed using a different language or technology
++ Each service may use a different database
+- Too many projects to code and maintain
+
+Institute
+---------
+1) CourseDB
+   - Course table
+2) BatchDB
+   - Course table (Only CourseId)
+   - Batch table
+3) StudentDB
+   - Batch table (Only BatchId)
+   - Student table
+
+Purchase Order
+--------------
+1) SupplierDB
+   - Supplier table
+2) ItemDB
+   - Item table
+3) PODB
+   - Supplier table (Only SuplNo)
+   - POMaster table
+   - Item table (Only ItemCode)
+   - PODetail table
+
+
+
+
+
+
+
+
+
+

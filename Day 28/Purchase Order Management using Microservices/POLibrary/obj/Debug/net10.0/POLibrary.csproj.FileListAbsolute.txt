@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\bin\Debug\net10.0\POLibrary.deps.json
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\bin\Debug\net10.0\POLibrary.runtimeconfig.json
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\bin\Debug\net10.0\POLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\bin\Debug\net10.0\POLibrary.pdb
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.csproj.AssemblyReference.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\refint\POLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.pdb
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\POLibrary.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\POLibrary\obj\Debug\net10.0\ref\POLibrary.dll

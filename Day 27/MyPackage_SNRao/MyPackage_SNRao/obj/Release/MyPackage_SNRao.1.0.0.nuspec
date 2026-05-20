@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>MyPackage_SNRao</id>
+    <version>1.0.0</version>
+    <authors>S.N.Rao</authors>
+    <description>This is a simple arithmetic package</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net10.0" />
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\INTDE26DFSA001\Day 27\MyPackage_SNRao\MyPackage_SNRao\bin\Release\net10.0\MyPackage_SNRao.dll" target="lib\net10.0\MyPackage_SNRao.dll" />
+  </files>
+</package>

@@ -1,0 +1,22 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>JS Callback</title>
+    <script>
+        function sayHi(firstName, lastName, callback) {
+            alert("Hi, " + firstName + " " + lastName);
+            callback();
+        }
+        function welcome() {
+            alert("Welcome");
+        }
+        function greet() {
+            sayHi("Ramesh", "Kumar", welcome);
+        }
+    </script>
+</head>
+<body onload="greet()">
+
+</body>
+</html>

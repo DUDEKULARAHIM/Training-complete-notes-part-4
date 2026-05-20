@@ -1,0 +1,543 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\polibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\polibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\repos\\efpodetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\repos\\efpodetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\podbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\repos\\ipodetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\repos\\ipodetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\repos\\efpomasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\repos\\efpomasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\poexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\poexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\models\\itemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\models\\itemdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\repos\\ipomasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\repos\\ipomasterrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\podetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\podetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\polibrary\\models\\pomaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A6EBD68-4C62-47CE-9D4E-0791480AAAE1}|POLibrary\\POLibrary.csproj|solutionrelative:polibrary\\models\\pomaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\models\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|solutionrelative:itemwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemwebapi\\itemwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|solutionrelative:itemwebapi\\itemwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemwebapi\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{399F62B4-681E-4EA3-BBD0-70A197477DE3}|ItemWebApi\\ItemWebApi.csproj|solutionrelative:itemwebapi\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\repos\\efitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\repos\\efitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\itemlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\itemlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\repos\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\repos\\iitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\itemlibrary\\models\\itemexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8132643-7FFB-495B-BCB8-830C5C19B85A}|ItemLibrary\\ItemLibrary.csproj|solutionrelative:itemlibrary\\models\\itemexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|solutionrelative:supplierwebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\models\\supplierdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\models\\supplierdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/LTIN719146_SQLEXPRESS/SupplierDB/True/SqlTable/dbo.Supplier.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|solutionrelative:supplierwebapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierwebapi\\supplierwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|solutionrelative:supplierwebapi\\supplierwebapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierwebapi\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37D4FB36-DFEB-4F96-B0DB-0922EED17E73}|SupplierWebApi\\SupplierWebApi.csproj|solutionrelative:supplierwebapi\\controllers\\suppliercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\supplierlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\supplierlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\repos\\efsupplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\repos\\efsupplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\models\\supplierexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\models\\supplierexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|c:\\intde26dfsa001\\day 28\\purchase order management using microservices\\supplierlibrary\\repos\\isupplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF5B4176-1F3C-458C-9D89-B6E807C117DA}|SupplierLibrary\\SupplierLibrary.csproj|solutionrelative:supplierlibrary\\repos\\isupplierrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EFPODetailRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\EFPODetailRepository.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Repos\\EFPODetailRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\EFPODetailRepository.cs",
+              "RelativeToolTip": "POLibrary\\Repos\\EFPODetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:21:19.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPODetailRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\IPODetailRepository.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Repos\\IPODetailRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\IPODetailRepository.cs",
+              "RelativeToolTip": "POLibrary\\Repos\\IPODetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:20:24.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EFPOMasterRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\EFPOMasterRepository.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Repos\\EFPOMasterRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\EFPOMasterRepository.cs",
+              "RelativeToolTip": "POLibrary\\Repos\\EFPOMasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:18:46.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "POException.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\POException.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\POException.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\POException.cs",
+              "RelativeToolTip": "POLibrary\\Models\\POException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:17:58.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PODBContext.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\PODBContext.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\PODBContext.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\PODBContext.cs",
+              "RelativeToolTip": "POLibrary\\Models\\PODBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:12:47.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "POLibrary",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\POLibrary.csproj",
+              "RelativeDocumentMoniker": "POLibrary\\POLibrary.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\POLibrary.csproj",
+              "RelativeToolTip": "POLibrary\\POLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T06:57:50.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPOMasterRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\IPOMasterRepository.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Repos\\IPOMasterRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Repos\\IPOMasterRepository.cs",
+              "RelativeToolTip": "POLibrary\\Repos\\IPOMasterRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:10:54.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PODetail.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\PODetail.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\PODetail.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\PODetail.cs",
+              "RelativeToolTip": "POLibrary\\Models\\PODetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:04:08.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "POMaster.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\POMaster.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\POMaster.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\POMaster.cs",
+              "RelativeToolTip": "POLibrary\\Models\\POMaster.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:02:48.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\Item.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\Item.cs",
+              "RelativeToolTip": "POLibrary\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:01:11.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "POLibrary\\Models\\Supplier.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\POLibrary\\Models\\Supplier.cs",
+              "RelativeToolTip": "POLibrary\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:58:09.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ItemDBContext.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\ItemDBContext.cs",
+              "RelativeDocumentMoniker": "ItemLibrary\\Models\\ItemDBContext.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\ItemDBContext.cs",
+              "RelativeToolTip": "ItemLibrary\\Models\\ItemDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:12:10.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EFItemRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Repos\\EFItemRepository.cs",
+              "RelativeDocumentMoniker": "ItemLibrary\\Repos\\EFItemRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Repos\\EFItemRepository.cs",
+              "RelativeToolTip": "ItemLibrary\\Repos\\EFItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:23:14.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IItemRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Repos\\IItemRepository.cs",
+              "RelativeDocumentMoniker": "ItemLibrary\\Repos\\IItemRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Repos\\IItemRepository.cs",
+              "RelativeToolTip": "ItemLibrary\\Repos\\IItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:20:46.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ItemException.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\ItemException.cs",
+              "RelativeDocumentMoniker": "ItemLibrary\\Models\\ItemException.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\ItemException.cs",
+              "RelativeToolTip": "ItemLibrary\\Models\\ItemException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:18:44.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "ItemLibrary\\Models\\Item.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\Models\\Item.cs",
+              "RelativeToolTip": "ItemLibrary\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:08:53.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\Supplier.cs",
+              "RelativeDocumentMoniker": "SupplierLibrary\\Models\\Supplier.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\Supplier.cs",
+              "RelativeToolTip": "SupplierLibrary\\Models\\Supplier.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:28:19.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ItemWebApi",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\ItemWebApi.csproj",
+              "RelativeDocumentMoniker": "ItemWebApi\\ItemWebApi.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\ItemWebApi.csproj",
+              "RelativeToolTip": "ItemWebApi\\ItemWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T06:32:00.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "ItemWebApi\\Program.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\Program.cs",
+              "RelativeToolTip": "ItemWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:37:22.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ItemController.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\Controllers\\ItemController.cs",
+              "RelativeDocumentMoniker": "ItemWebApi\\Controllers\\ItemController.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemWebApi\\Controllers\\ItemController.cs",
+              "RelativeToolTip": "ItemWebApi\\Controllers\\ItemController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAUwCIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:33:05.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ItemLibrary",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\ItemLibrary.csproj",
+              "RelativeDocumentMoniker": "ItemLibrary\\ItemLibrary.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\ItemLibrary\\ItemLibrary.csproj",
+              "RelativeToolTip": "ItemLibrary\\ItemLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T06:08:34.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "SupplierWebApi\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "SupplierWebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T05:06:37.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Program.cs",
+              "RelativeDocumentMoniker": "SupplierWebApi\\Program.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Program.cs",
+              "RelativeToolTip": "SupplierWebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T05:00:04.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SupplierException.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\SupplierException.cs",
+              "RelativeDocumentMoniker": "SupplierLibrary\\Models\\SupplierException.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\SupplierException.cs",
+              "RelativeToolTip": "SupplierLibrary\\Models\\SupplierException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:48:17.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SupplierDBContext.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\SupplierDBContext.cs",
+              "RelativeDocumentMoniker": "SupplierLibrary\\Models\\SupplierDBContext.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Models\\SupplierDBContext.cs",
+              "RelativeToolTip": "SupplierLibrary\\Models\\SupplierDBContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAACaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:31:06.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "dbo.Supplier [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/LTIN719146_SQLEXPRESS/SupplierDB/True/SqlTable/dbo.Supplier.sql",
+              "ToolTip": "dbo.Supplier [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-04-06T05:13:42.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EFSupplierRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Repos\\EFSupplierRepository.cs",
+              "RelativeDocumentMoniker": "SupplierLibrary\\Repos\\EFSupplierRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Repos\\EFSupplierRepository.cs",
+              "RelativeToolTip": "SupplierLibrary\\Repos\\EFSupplierRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAD8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:46:10.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ISupplierRepository.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Repos\\ISupplierRepository.cs",
+              "RelativeDocumentMoniker": "SupplierLibrary\\Repos\\ISupplierRepository.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\Repos\\ISupplierRepository.cs",
+              "RelativeToolTip": "SupplierLibrary\\Repos\\ISupplierRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:45:12.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SupplierController.cs",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Controllers\\SupplierController.cs",
+              "RelativeDocumentMoniker": "SupplierWebApi\\Controllers\\SupplierController.cs",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\Controllers\\SupplierController.cs",
+              "RelativeToolTip": "SupplierWebApi\\Controllers\\SupplierController.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAE0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T04:43:16.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "SupplierWebApi",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\SupplierWebApi.csproj",
+              "RelativeDocumentMoniker": "SupplierWebApi\\SupplierWebApi.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierWebApi\\SupplierWebApi.csproj",
+              "RelativeToolTip": "SupplierWebApi\\SupplierWebApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T04:41:58.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SupplierLibrary",
+              "DocumentMoniker": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\SupplierLibrary.csproj",
+              "RelativeDocumentMoniker": "SupplierLibrary\\SupplierLibrary.csproj",
+              "ToolTip": "C:\\INTDE26DFSA001\\Day 28\\Purchase Order Management using Microservices\\SupplierLibrary\\SupplierLibrary.csproj",
+              "RelativeToolTip": "SupplierLibrary\\SupplierLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-06T04:27:46.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

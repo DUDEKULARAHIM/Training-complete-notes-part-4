@@ -1,0 +1,11 @@
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\bin\Debug\net10.0\MockLibrary.deps.json
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\bin\Debug\net10.0\MockLibrary.dll
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\bin\Debug\net10.0\MockLibrary.pdb
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.dll
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\refint\MockLibrary.dll
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\MockLibrary.pdb
+C:\INTDE26DFSA001\Day 27\MockLibrary\MockLibrary\obj\Debug\net10.0\ref\MockLibrary.dll

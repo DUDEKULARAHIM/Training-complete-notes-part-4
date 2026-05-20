@@ -1,0 +1,14 @@
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\bin\Debug\net10.0\ItemLibrary.deps.json
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\bin\Debug\net10.0\ItemLibrary.runtimeconfig.json
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\bin\Debug\net10.0\ItemLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\bin\Debug\net10.0\ItemLibrary.pdb
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.csproj.AssemblyReference.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.AssemblyInfoInputs.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.AssemblyInfo.cs
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.csproj.CoreCompileInputs.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\refint\ItemLibrary.dll
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.pdb
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ItemLibrary.genruntimeconfig.cache
+C:\INTDE26DFSA001\Day 28\Purchase Order Management using Microservices\ItemLibrary\obj\Debug\net10.0\ref\ItemLibrary.dll
